@@ -14,7 +14,6 @@ Mikrodenetleyiciler (STM32, ESP32, PIC, Arduino) ve endüstriyel otomasyon siste
 ![PIC](https://img.shields.io/badge/PIC-000000?style=for-the-badge&logo=microchip&logoColor=white)
 
 ### 🎨 PCB Tasarım ve 3D Modelleme
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kiCad&logoColor=white)
 ![PCB Design](https://img.shields.io/badge/PCB_Design-000000?style=for-the-badge&logo=print&logoColor=white)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
 
