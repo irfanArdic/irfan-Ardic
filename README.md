@@ -1,4 +1,4 @@
-# Merhaba, Ben [Adınız Soyadınız]! 👋
+# Merhaba, Ben [irfan ARDIÇ]! 👋
 
 👨‍🏫 **Endüstriyel Otomasyon Öğretmeni** ve **MCU Geliştiricisi**
 
