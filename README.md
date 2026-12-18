@@ -1,4 +1,4 @@
-# Merhaba, Ben [irfan ARDIÇ]! 👋
+# Merhaba, Ben irfan ARDIÇ! 👋
 
 👨‍🏫 **Endüstriyel Otomasyon Öğretmeni** ve **MCU Geliştiricisi**
 
@@ -18,9 +18,9 @@ Mikrodenetleyiciler (STM32, ESP32, PIC, Arduino) ve endüstriyel otomasyon siste
 - PLC programlama (Ladder/Structured Text) temellerini anlatan açık kaynak dokümanlar hazırlamak.
 
 ### 📫 Bana Ulaşın
-- LinkedIn: [linkedin.com/in/irfan-ardıç-3aa660300]
-- E-posta: [irfanardic@hotmail.com.tr]
-- Web Sitesi/Blog: [Bin1.tr]
+- LinkedIn: linkedin.com/in/irfan-ardıç-3aa660300
+- E-posta: irfanardic@hotmail.com.tr
+- Web Sitesi/Blog: Bin1.tr
 
 ---
 *"Kod yazmak, makinelere nasıl düşüneceklerini öğretmektir."*
