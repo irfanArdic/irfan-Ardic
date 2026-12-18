@@ -25,9 +25,9 @@ Mikrodenetleyiciler (STM32, ESP32, PIC, Arduino) ve endüstriyel otomasyon siste
 - **PCB tasarımı** ve **SolidWorks** ile mekanik kasa/modelleme çalışmaları.
 
 ### 📫 Bana Ulaşın
-- LinkedIn: [LinkedIn Profilim](https://linkedin.com/in/irfan-ardıç-3aa660300)
-- E-posta: [irfanardic@hotmail.com.tr](mailto:irfanardic@hotmail.com.tr)
-- Web Sitesi/Blog: [Bin1.tr](https://bin1.tr)
+- LinkedIn: <a href="https://www.linkedin.com/in/irfan-ard%C4%B1%C3%A7-3aa660300" target="_blank" rel="noopener noreferrer">Profilime Git</a>
+- E-posta: <a href="mailto:irfanardic@hotmail.com.tr">irfanardic@hotmail.com.tr</a>
+- Web Sitesi/Blog: <a href="https://bin1.tr" target="_blank" rel="noopener noreferrer">bin1.tr</a>
 
 ---
 *"Kod yazmak, makinelere nasıl düşüneceklerini öğretmektir."*
