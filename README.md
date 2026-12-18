@@ -1,4 +1,4 @@
-# Merhaba, Ben irfan ARDIÇ! 👋
+# Merhaba, Ben İrfan ARDIÇ! 👋
 
 👨‍🏫 **Endüstriyel Otomasyon Öğretmeni** ve **MCU Geliştiricisi**
 
@@ -11,16 +11,24 @@ Mikrodenetleyiciler (STM32, ESP32, PIC, Arduino) ve endüstriyel otomasyon siste
 ![MicroPython](https://img.shields.io/badge/MicroPython-2B2B2B?style=for-the-badge&logo=microPython&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![PIC](https://img.shields.io/badge/PIC-000000?style=for-the-badge&logo=microchip&logoColor=white)
+
+### 🎨 PCB Tasarım ve 3D Modelleme
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kiCad&logoColor=white)
+![PCB Design](https://img.shields.io/badge/PCB_Design-000000?style=for-the-badge&logo=print&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
 
 ### 🌱 Şu Anda Üzerinde Çalıştıklarım
 - Öğrencilerim için hazırladığım **STM32 ve FreeRTOS** eğitim materyallerini GitHub'a aktarmak.
 - Endüstriyel IoT (IIoT) projeleri için **ESP32 ve MQTT** entegrasyonları.
 - PLC programlama (Ladder/Structured Text) temellerini anlatan açık kaynak dokümanlar hazırlamak.
+- **PIC mikrodenetleyiciler** ile gömülü sistem projeleri geliştirme.
+- **PCB tasarımı** ve **SolidWorks** ile mekanik kasa/modelleme çalışmaları.
 
 ### 📫 Bana Ulaşın
-- LinkedIn: linkedin.com/in/irfan-ardıç-3aa660300
-- E-posta: irfanardic@hotmail.com.tr
-- Web Sitesi/Blog: Bin1.tr
+- LinkedIn: [LinkedIn Profilim](https://linkedin.com/in/irfan-ardıç-3aa660300)
+- E-posta: [irfanardic@hotmail.com.tr](mailto:irfanardic@hotmail.com.tr)
+- Web Sitesi/Blog: [Bin1.tr](https://bin1.tr)
 
 ---
 *"Kod yazmak, makinelere nasıl düşüneceklerini öğretmektir."*
